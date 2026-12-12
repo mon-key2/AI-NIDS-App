@@ -1,7 +1,13 @@
 *.csv
 !results/model_comparison.csv
-models_saved/
-*.joblib
+!UNSW_NB15_testing-set.csv
+
+models_saved/*
+!models_saved/xgboost.joblib
+!models_saved/xgboost_attack_cat.joblib
+!models_saved/model_info.joblib
+!models_saved/attack_cat_encoder.joblib
+
 *.pkl
 __pycache__/
 *.pyc
